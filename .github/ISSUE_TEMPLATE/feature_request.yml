@@ -1,0 +1,50 @@
+name: Feature request
+description: Propose a product improvement or new capability
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: Explain the user need before proposing an implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should become easier, safer, or more useful?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Possible approach
+      description: Optional implementation ideas or alternatives.
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Why now?
+      options:
+        - Safety or privacy risk
+        - Blocks core product use
+        - Improves reliability or accessibility
+        - Improves engagement or polish
+        - Future exploration
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: considerations
+    attributes:
+      label: Product considerations
+      options:
+        - label: I considered privacy and sensitive-data implications.
+        - label: I considered failure, offline, and permission-denied states.
+        - label: I searched existing issues and the roadmap.
+          required: true

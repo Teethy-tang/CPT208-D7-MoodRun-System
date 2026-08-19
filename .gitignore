@@ -7,8 +7,14 @@ node_modules/
 dist/
 dist-ssr/
 coverage/
+test-results/
+playwright-report/
+blob-report/
 *.log
 *.local
+.env
+.env.*
+!.env.example
 
 .vscode/
 .idea/
