@@ -5,7 +5,7 @@ This roadmap expresses order and release gates, not fixed delivery dates. Issues
 ## P0 — Product foundation and safety
 
 - [x] Preserve the coursework demo as a branch, tag, and release.
-- [x] Add CI, contribution workflow, ownership, issue forms, and repository policies.
+- [x] Add lightweight CI, contribution guidance, and repository protection.
 - [ ] Handle the existing `supportLevel: crisis` signal before any normal running recommendation.
 - [ ] Replace percentage-like mood certainty with calibrated confidence bands.
 - [ ] Add tests for crisis language, negation, quotations, mixed mood, and uncertain input.

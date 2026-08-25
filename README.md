@@ -75,6 +75,8 @@ npm run audit
 npm run preview
 ```
 
+`npm run check` is the routine pre-merge check. `npm run audit` is a manual dependency review to run when dependencies change and before a release.
+
 ## Environment variables
 
 The current map implementation uses public browser credentials:
@@ -95,7 +97,7 @@ For GitHub Pages, configure these repository secrets:
 
 ```text
 .
-|-- .github/                 # CI, deployment, templates, ownership
+|-- .github/                 # CI, deployment, pull-request template
 |-- docs/                    # Architecture, decisions, product specifications
 |-- public/                  # Static application and audio assets
 |-- src/
@@ -107,15 +109,14 @@ For GitHub Pages, configure these repository secrets:
 |-- CHANGELOG.md
 |-- CONTRIBUTING.md
 |-- ROADMAP.md
-|-- SECURITY.md
-`-- SUPPORT.md
+`-- SECURITY.md
 ```
 
 The codebase remains a single web package for now. A future move to `apps/web`, `apps/mobile`, `services/api`, and shared packages will happen only when the backend or mobile client exists; the repository will not be reorganised speculatively.
 
 ## Development workflow
 
-`main` is the product line and should remain deployable. Create a short-lived branch, open a pull request, and merge only after automated checks pass. Do not develop directly on the archived coursework branch.
+`main` is the product line and should remain deployable. For now, the solo workflow is deliberately small: create a short-lived branch, open a pull request, and merge after the `Build` check passes. Do not develop directly on the archived coursework branch.
 
 Read [CONTRIBUTING.md](./CONTRIBUTING.md) before making a change. Security-sensitive findings should follow [SECURITY.md](./SECURITY.md), not a public issue.
 

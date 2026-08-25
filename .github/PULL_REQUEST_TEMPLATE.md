@@ -1,24 +1,13 @@
-## Summary
+## What changed
 
 Describe what changed and why.
 
-## Product impact
-
-- User-visible behaviour:
-- Privacy or safety impact:
-- Migration or compatibility impact:
-
-## Validation
+## Checks
 
 - [ ] `npm run check`
 - [ ] Relevant UI flow tested manually
-- [ ] No credentials, raw user mood text, or location traces were committed
-- [ ] Documentation updated when behaviour or architecture changed
+- [ ] No secrets or real mood/location data were committed
 
-## Screenshots or recordings
+## Notes
 
-Add before/after evidence for user-interface changes, or write `Not applicable`.
-
-## Follow-up work
-
-List intentionally deferred work and link an issue where appropriate.
+Add screenshots for UI changes and mention any privacy, safety, or follow-up concerns. Delete this section if it is not needed.

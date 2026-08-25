@@ -8,10 +8,9 @@ Notable product and repository changes are documented here. MoodRun follows sema
 
 - Product-focused repository documentation and roadmap.
 - Continuous integration for type-checking and production builds.
-- Issue forms, pull-request template, code ownership, and contribution guidance.
-- Dependabot configuration for npm and GitHub Actions.
-- Privacy, support, conduct, and security policies.
-- A blocking high-severity dependency audit in continuous integration.
+- A lightweight pull-request template and contribution guidance.
+- Privacy and security guidance for product development.
+- A manual high-severity dependency audit command.
 
 ### Changed
 
@@ -19,6 +18,7 @@ Notable product and repository changes are documented here. MoodRun follows sema
 - Changed deployment installs from `npm install` to reproducible `npm ci`.
 - Declared the supported Node.js and npm versions.
 - Refreshed the lockfile to secure Vite, PostCSS, and Nano ID releases.
+- Kept routine CI focused on installation, type-checking, and production builds for the solo-development phase.
 
 ## Coursework Demo v1.0.0 - 2026-08-19
 

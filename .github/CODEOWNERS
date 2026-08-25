@@ -1,9 +1,0 @@
-# Default ownership
-* @Teethy-tang
-
-# Product-sensitive areas
-/.github/ @Teethy-tang
-/docs/ @Teethy-tang
-/src/features/mood-engine/ @Teethy-tang
-/src/features/run-session/ @Teethy-tang
-/src/services/storage/ @Teethy-tang
